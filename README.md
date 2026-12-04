@@ -1,6 +1,6 @@
 # SignalDesk
 
-iPhone-first intelligence aggregator + full-text in-app reader for Finance, Macro Markets, Equity Valuation, Data Science, Analytics, and AI/ML.
+iPhone-first intelligence aggregator and full-text in-app reader for finance, macro markets, equity valuation, data science, analytics, and AI/ML.
 
 ## Stack
 
@@ -10,8 +10,9 @@ iPhone-first intelligence aggregator + full-text in-app reader for Finance, Macr
 
 ## Run
 
+From this repository:
+
 ```bash
-cd signaldesk
 npm install
 npm run dev
 ```
@@ -32,6 +33,6 @@ npm run build && npm start
 
 ## Notes
 
-- Zero mock articles — curated library uses real public feed URLs.
-- Custom feeds persist in IndexedDB; Saved articles store full extracted HTML offline.
-- Lyn Alden may return HTTP 202 intermittently; IMF/Mode public RSS were unavailable at build time and were replaced with Bloomberg Markets / Databricks / Analytics Vidhya.
+- Zero mock articles. The curated library uses real public feed URLs.
+- Custom feeds persist in IndexedDB. Saved articles store full extracted HTML offline.
+- Lyn Alden may return HTTP 202 intermittently. IMF and Mode public RSS were unavailable at build time and were replaced with Bloomberg Markets, Databricks, and Analytics Vidhya.
